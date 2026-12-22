@@ -185,6 +185,9 @@ class JyProject(JyProjectBase, MediaOpsMixin, TextOpsMixin, VfxOpsMixin, Mocking
                 }
         else:
             # Windows 本地导出
+            # 注：上游仓库此分支原本为空，导致 IndentationError。
+            # 最小修复：补 pass 使模块可导入；实际导出请通过 remote_host 或 auto_exporter.py。
+            pass
 
     @staticmethod
     def get_screen_recorder(output_dir: str = None):
